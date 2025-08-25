@@ -1,0 +1,43 @@
+# =================================================================
+# File .gitignore per Progetti Python & Visual Studio Code
+# =================================================================
+
+# Cartelle degli Ambienti Virtuali
+# Ignora le cartelle più comuni per gli ambienti virtuali.
+venv/
+env/
+.venv/
+.env/
+
+# Cache e Bytecode di Python
+# File generati automaticamente da Python durante l'esecuzione.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File di configurazione degli Editor e IDE
+# Cartella specifica di Visual Studio Code.
+.vscode/
+
+# File del sistema operativo
+# File di sistema comuni su macOS e Windows.
+.DS_Store
+Thumbs.db
+
+# File di test e report di copertura
+# Cartelle e file generati da strumenti di test come pytest e coverage.
+.pytest_cache/
+.coverage
+htmlcov/
+
+# File di build e distribuzione
+# Cartelle generate quando crei un pacchetto distribuibile.
+build/
+dist/
+*.egg-info/
+
+# File di segreti e variabili d'ambiente locali
+# MAI caricare file che contengono password o chiavi API.
+.env
+*.env
