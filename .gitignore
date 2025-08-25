@@ -41,3 +41,6 @@ dist/
 # MAI caricare file che contengono password o chiavi API.
 .env
 *.env
+
+# Ignora la cartella non-tracciare
+non-tracciare/
